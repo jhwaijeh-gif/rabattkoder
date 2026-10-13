@@ -158,6 +158,11 @@
     header.hero{padding:64px 0 24px;}
     .cta{padding:40px 24px;}
   }
+  /* Telefon: numret ovanför rubriken så att text och bilder får hela bredden (Judes besked 2026-10-13) */
+  @media(max-width:640px){
+    .step{grid-template-columns:minmax(0,1fr);gap:12px;padding:26px 0;}
+    .step-n{width:30px;height:30px;font-size:13px;}
+  }
 </style>
 </head>
 <body>
@@ -281,7 +286,7 @@
           <h3>Skriv prompten</h3>
           <p>Gå tillbaka till chatten i Claude. Det här är textrutan där du skriver. Bifoga en <b>skärmbild eller länk</b> till produkten du vill köpa och klistra in prompten nedan. Claude letar upp koder, lägger varan i kassan och testar koderna en i taget tills en fungerar.</p>
           <figure class="fig">
-            <img src="images/claude-prompt-bar.png" alt="Claudes textruta där du klistrar in prompten">
+            <img src="images/claude-prompt-bar.png?v=2" alt="Claudes textruta där du klistrar in prompten">
             <figcaption>Steg 7 · Klistra in i textrutan i Claude</figcaption>
           </figure>
           <div class="prompt">
